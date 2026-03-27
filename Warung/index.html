@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RM. Nasukha Rizki (Mba Sri) - Warung Makan Tradisional</title>
+    <meta name="description"
+        content="Nikmati kelezatan masakan tradisional di RM. Nasukha Rizki. Pesan sekarang melalui WhatsApp!">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-analytics-compat.js"></script>
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyDl9C19s4Qc8_5soBC510pAUbFZPpH1MeQ",
+            authDomain: "warunguka-ba276.firebaseapp.com",
+            projectId: "warunguka-ba276",
+            storageBucket: "warunguka-ba276.firebasestorage.app",
+            messagingSenderId: "712496051735",
+            appId: "1:712496051735:web:cfb2b16d86e8244b704e52",
+            measurementId: "G-NYF3BFKGYJ"
+        };
+        firebase.initializeApp(firebaseConfig);
+        firebase.analytics();
+    </script>
+</head>
+
+<body>
+    <header id="navbar" class="navbar">
+        <div class="container nav-container">
+            <div class="logo-group">
+                <div class="logo-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                        <polyline points="9 22 9 12 15 12 15 22" />
+                    </svg>
+                </div>
+                <h1 class="logo">RM. Nasukha Rizki</h1>
+            </div>
+            <nav>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#tentang" class="nav-link">Tentang</a>
+                <a href="#lokasi" class="nav-link">Lokasi</a>
+                <a href="#kontak" class="nav-link">Kontak</a>
+            </nav>
+            <div id="cart-icon-container">
+                <button id="cart-btn" class="cart-toggle">
+                    <span class="cart-icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="9" cy="21" r="1" />
+                            <circle cx="20" cy="21" r="1" />
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                        </svg>
+                        <span id="cart-count">0</span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <span class="badge">Lezat & Terjangkau</span>
+                <h2>Sajian Tradisional <br>Penuh <span class="text-gradient">Cita Rasa</span></h2>
+                <p>RM. Nasukha Rizki (Mba Sri) menghadirkan kehangatan masakan rumah dengan bahan pilihan terbaik.</p>
+                <div class="hero-actions">
+                    <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+                    <a href="https://wa.me/6281556418340" class="btn btn-secondary">Hubungi Kami</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Menu Utama Kami</h2>
+                    <p>Pilih pilihan favorit Anda dan pesan secara langsung</p>
+                </div>
+                <div id="menu-grid" class="menu-grid">
+                    <!-- Menu items will be injected by main.js -->
+                </div>
+            </div>
+        </section>
+
+        <section id="tentang" class="about-section">
+            <div class="container split-layout">
+                <div class="about-text">
+                    <h2>Warung Makan Mba Sri</h2>
+                    <p>Berdiri di pusat Kedamin Hulu, kami berkomitmen menyajikan hidangan yang tidak hanya
+                        mengenyangkan tapi juga meresap ke hati. Dari Soto Ayam yang gurih hingga Gado-Gado yang segar.
+                    </p>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <h3>Jam Operasional</h3>
+                            <p>Buka: 06.30 - 16.00 WIB</p>
+                        </div>
+                        <div class="info-item">
+                            <h3>Alamat</h3>
+                            <p>RWQM+G25, Unnamed Road, Putussibau Sel., Kedamin Hulu, Kec. Putussibau Sel., Kabupaten
+                                Kapuas Hulu, Kalimantan Barat 78753</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="assets/hero.jpg" alt="Resep Tradisional">
+                </div>
+            </div>
+        </section>
+
+        <section id="lokasi" class="location-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Lokasi Kami</h2>
+                    <p>Kunjungi kami di Putussibau Selatan untuk pengalaman rasa yang tak terlupakan</p>
+                </div>
+                <div class="location-grid">
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.3900742127276!2d112.9300473748281!3d0.8387750991530962!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3201ea737894499b%3A0x8981f652a5d308ab!2sWarung%20Gado%22%20Mbak%20Sri%20Wahyuni%20Putussibau!5e0!3m2!1sid!2sid!4v1742399120000!5m2!1sid!2sid"
+                            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="location-info-card">
+                        <div class="location-details">
+                            <div class="loc-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div class="loc-text">
+                                <h3>Alamat Lengkap</h3>
+                                <p>RWQM+G25, Unnamed Road, Putussibau Sel., Kedamin Hulu, Kec. Putussibau Sel.,
+                                    Kabupaten Kapuas Hulu, Kalimantan Barat 78753</p>
+                            </div>
+                        </div>
+                        <div class="location-details">
+                            <div class="loc-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 6 12 12 16 14" />
+                                </svg>
+                            </div>
+                            <div class="loc-text">
+                                <h3>Jam Buka</h3>
+                                <p>Setiap Hari: 06.30 - 16.00 WIB</p>
+                            </div>
+                        </div>
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=0.838775,112.9326223"
+                            target="_blank" class="btn btn-primary btn-block route-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" style="margin-right: 8px;">
+                                <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                            </svg>
+                            Tunjukkan Rute
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="kontak">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>RM. Nasukha Rizki</h3>
+                    <p>Masakan khas nusantara yang menggugah selera.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigasi</h4>
+                    <a href="#">Beranda</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#tentang">Tentang</a>
+                </div>
+                <div class="footer-social">
+                    <h4>WhatsApp Admin</h4>
+                    <p>0815 5641 8340</p>
+                    <a href="https://wa.me/6281556418340" class="btn-whatsapp">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                        Chat Sekarang
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 RM. Nasukha Rizki. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Pesanan Anda</h3>
+            <button id="close-cart" class="close-btn">&times;</button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- Cart items will be injected here -->
+            <div class="empty-cart">Keranjang masih kosong</div>
+        </div>
+        <div class="cart-form">
+            <div class="form-group">
+                <label for="customer-name">Nama Pemesan</label>
+                <input type="text" id="customer-name" placeholder="Masukkan nama Anda">
+            </div>
+            <div class="form-group">
+                <label for="order-type">Pilihan Pesanan</label>
+                <select id="order-type">
+                    <option value="Take Away">Bungkus / Take Away</option>
+                </select>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-amount">Rp 0</span>
+            </div>
+            <button id="checkout-btn" class="btn btn-primary btn-block" disabled>Pesan via WhatsApp</button>
+        </div>
+    </div>
+    <div id="overlay" class="overlay"></div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
